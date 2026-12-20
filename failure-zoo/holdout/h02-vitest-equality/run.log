@@ -1,0 +1,9 @@
+2026-12-15T10:00:00.0000000Z ##[group]Run npx vitest run
+2026-12-15T10:00:00.1370000Z npx vitest run
+2026-12-15T10:00:00.2740000Z ##[endgroup]
+2026-12-15T10:00:00.4110000Z  FAIL  src/price.test.ts > formatPrice > keeps two decimals
+2026-12-15T10:00:00.5480000Z AssertionError: expected '$10' to deeply equal '$10.00'
+2026-12-15T10:00:00.6850000Z  ❯ src/price.test.ts:8:31
+2026-12-15T10:00:00.8220000Z  Test Files  1 failed | 9 passed (10)
+2026-12-15T10:00:00.9590000Z       Tests  1 failed | 61 passed (62)
+2026-12-15T10:00:01.0960000Z ##[error]Process completed with exit code 1.

@@ -1,0 +1,9 @@
+2026-12-15T15:00:00.0000000Z ##[group]Run golangci-lint run
+2026-12-15T15:00:00.1370000Z golangci-lint run
+2026-12-15T15:00:00.2740000Z ##[endgroup]
+2026-12-15T15:00:00.4110000Z store/file.go:58:12: Error return value of `f.Close` is not checked (errcheck)
+2026-12-15T15:00:00.5480000Z     defer f.Close()
+2026-12-15T15:00:00.6850000Z                ^
+2026-12-15T15:00:00.8220000Z 1 issues:
+2026-12-15T15:00:00.9590000Z * errcheck: 1
+2026-12-15T15:00:01.0960000Z ##[error]Process completed with exit code 1.

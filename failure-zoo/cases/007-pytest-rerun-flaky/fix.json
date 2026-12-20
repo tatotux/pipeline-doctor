@@ -1,0 +1,6 @@
+{
+  "summary": "Replaced sleep-based expiry with a fake clock in the cache test.",
+  "files": [
+    "tests/test_cache.py"
+  ]
+}

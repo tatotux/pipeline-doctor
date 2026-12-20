@@ -1,0 +1,6 @@
+2026-12-15T16:00:00.0000000Z ##[group]Run docker build -t worker .
+2026-12-15T16:00:00.1370000Z docker build -t worker .
+2026-12-15T16:00:00.2740000Z ##[endgroup]
+2026-12-15T16:00:00.4110000Z Step 4/9 : COPY config/settings.prod.yaml /app/config/
+2026-12-15T16:00:00.5480000Z COPY failed: file not found in build context or excluded by .dockerignore: stat config/settings.prod.yaml: file does not exist
+2026-12-15T16:00:00.6850000Z ##[error]Process completed with exit code 1.

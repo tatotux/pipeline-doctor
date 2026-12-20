@@ -1,0 +1,7 @@
+2026-12-15T19:00:00.0000000Z ##[group]Run kubectl rollout status deploy/api --timeout=180s
+2026-12-15T19:00:00.1370000Z kubectl rollout status deploy/api --timeout=180s
+2026-12-15T19:00:00.2740000Z ##[endgroup]
+2026-12-15T19:00:00.4110000Z Waiting for deployment "api" rollout to finish: 1 old replicas are pending termination...
+2026-12-15T19:00:00.5480000Z api-6b8f7d9c5-q4wzt   0/1   CrashLoopBackOff   5   3m
+2026-12-15T19:00:00.6850000Z error: deployment "api" exceeded its progress deadline
+2026-12-15T19:00:00.8220000Z ##[error]Process completed with exit code 1.

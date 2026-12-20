@@ -1,0 +1,6 @@
+{
+  "summary": "Waited for the payment form to finish loading before clicking Pay, instead of relying on the default timeout.",
+  "files": [
+    "e2e/checkout.spec.ts"
+  ]
+}

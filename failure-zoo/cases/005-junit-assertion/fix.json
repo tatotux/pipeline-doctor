@@ -1,0 +1,6 @@
+{
+  "summary": "Added tax to the invoice total in InvoiceService.total().",
+  "files": [
+    "src/main/java/com/acme/InvoiceService.java"
+  ]
+}

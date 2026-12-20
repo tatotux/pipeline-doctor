@@ -1,0 +1,6 @@
+{
+  "summary": "Pruned unused Docker images before pulling, and moved the job to a larger runner.",
+  "files": [
+    ".github/workflows/ci.yml"
+  ]
+}

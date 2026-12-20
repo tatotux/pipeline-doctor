@@ -1,0 +1,8 @@
+2026-12-15T13:00:00.0000000Z ##[group]Run yarn install --frozen-lockfile
+2026-12-15T13:00:00.1370000Z yarn install --frozen-lockfile
+2026-12-15T13:00:00.2740000Z ##[endgroup]
+2026-12-15T13:00:00.4110000Z yarn install v1.22.22
+2026-12-15T13:00:00.5480000Z [1/4] Resolving packages...
+2026-12-15T13:00:00.6850000Z error Couldn't find any versions for "left-pad" that matches "9.9.9"
+2026-12-15T13:00:00.8220000Z info Visit https://yarnpkg.com/en/docs/cli/install for documentation about this command.
+2026-12-15T13:00:00.9590000Z ##[error]Process completed with exit code 1.

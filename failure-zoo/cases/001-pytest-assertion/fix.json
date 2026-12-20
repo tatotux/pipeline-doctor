@@ -1,0 +1,6 @@
+{
+  "summary": "Applied the coupon discount in calculate_total before summing item prices.",
+  "files": [
+    "src/shop/pricing.py"
+  ]
+}

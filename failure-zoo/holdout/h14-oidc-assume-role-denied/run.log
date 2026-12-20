@@ -1,0 +1,5 @@
+2026-12-15T22:00:00.0000000Z ##[group]Run aws-actions/configure-aws-credentials@v4
+2026-12-15T22:00:00.1370000Z Assuming role with OIDC
+2026-12-15T22:00:00.2740000Z ##[endgroup]
+2026-12-15T22:00:00.4110000Z Error: Could not assume role with OIDC: Not authorized to perform sts:AssumeRoleWithWebIdentity
+2026-12-15T22:00:00.5480000Z ##[error]Process completed with exit code 1.

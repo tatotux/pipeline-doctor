@@ -1,0 +1,17 @@
+{
+  "id": "h09-rust-unresolved-name",
+  "category": "build",
+  "root_cause": "rustc cannot find parse_header in scope in src/main.rs; the function was renamed.",
+  "evidence_lines": [
+    5,
+    6,
+    10
+  ],
+  "files": [
+    "src/main.rs"
+  ],
+  "similar_to": [
+    "020-tsc-property-missing",
+    "022-webpack-module-not-found"
+  ]
+}

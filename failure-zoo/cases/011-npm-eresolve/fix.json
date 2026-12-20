@@ -1,0 +1,7 @@
+{
+  "summary": "Upgraded @testing-library/react to a version whose peer range includes React 19.",
+  "files": [
+    "package.json",
+    "package-lock.json"
+  ]
+}

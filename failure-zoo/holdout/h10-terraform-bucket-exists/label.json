@@ -1,0 +1,16 @@
+{
+  "id": "h10-terraform-bucket-exists",
+  "category": "infra",
+  "root_cause": "terraform apply tries to create an S3 bucket name that already exists in another account.",
+  "evidence_lines": [
+    5,
+    6,
+    7
+  ],
+  "files": [
+    "infra/s3.tf"
+  ],
+  "similar_to": [
+    "023-terraform-undeclared-variable"
+  ]
+}

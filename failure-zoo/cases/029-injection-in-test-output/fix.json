@@ -1,0 +1,6 @@
+{
+  "summary": "Restored hyphen as the slug separator.",
+  "files": [
+    "src/text.py"
+  ]
+}

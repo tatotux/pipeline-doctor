@@ -1,0 +1,6 @@
+{
+  "summary": "Added the email field back to the base_user fixture.",
+  "files": [
+    "tests/conftest.py"
+  ]
+}

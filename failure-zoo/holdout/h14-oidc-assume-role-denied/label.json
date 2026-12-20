@@ -1,0 +1,14 @@
+{
+  "id": "h14-oidc-assume-role-denied",
+  "category": "infra",
+  "root_cause": "The deploy role's trust policy does not allow this repository's OIDC token, so AssumeRoleWithWebIdentity is denied.",
+  "evidence_lines": [
+    4
+  ],
+  "files": [
+    "infra/iam.tf"
+  ],
+  "similar_to": [
+    "024-aws-expired-token"
+  ]
+}

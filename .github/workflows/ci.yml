@@ -22,13 +22,16 @@ jobs:
         run: ruff check .
       - name: Unit tests
         run: python -m pytest -q
-      - name: Eval gate (baseline diagnoser)
-        run: pipeline-doctor eval --thresholds evals/thresholds.json --report evals/report.md --json evals/results.json
-      - name: Eval report in the job summary
+      - name: Eval gate, dev set
+        run: make eval-dev
+      - name: Eval gate, held-out set
         if: always()
-        run: cat evals/report.md >> "$GITHUB_STEP_SUMMARY"
+        run: make eval-holdout
+      - name: Eval reports in the job summary
+        if: always()
+        run: cat evals/report-dev.md evals/report-holdout.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: eval-results
-          path: evals/results.json
+          path: evals/results-*.json

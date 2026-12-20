@@ -1,0 +1,14 @@
+{
+  "id": "h12-action-timed-out",
+  "category": "timeout",
+  "root_cause": "The integration step exceeded its timeout-minutes and the action was stopped.",
+  "evidence_lines": [
+    5
+  ],
+  "files": [
+    ".github/workflows/ci.yml"
+  ],
+  "similar_to": [
+    "027-job-max-execution-time"
+  ]
+}

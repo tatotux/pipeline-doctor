@@ -1,0 +1,15 @@
+{
+  "id": "h05-yarn-missing-version",
+  "category": "dependency",
+  "root_cause": "package.json asks for left-pad 9.9.9, which does not exist on the registry.",
+  "evidence_lines": [
+    6
+  ],
+  "files": [
+    "package.json"
+  ],
+  "similar_to": [
+    "030-injection-and-secret-in-install",
+    "014-maven-unresolved-artifact"
+  ]
+}

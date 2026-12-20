@@ -1,0 +1,6 @@
+{
+  "summary": "Updated the import to the renamed component file.",
+  "files": [
+    "src/index.js"
+  ]
+}

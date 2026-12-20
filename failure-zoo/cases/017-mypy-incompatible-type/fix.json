@@ -1,0 +1,6 @@
+{
+  "summary": "Changed the return annotation to Optional[int] and handled None at the call sites.",
+  "files": [
+    "src/limits.py"
+  ]
+}
