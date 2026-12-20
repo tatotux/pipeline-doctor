@@ -1,0 +1,12 @@
+{
+  "id": "028-healthcheck-wait-timeout",
+  "category": "timeout",
+  "root_cause": "The step waiting for the api container healthcheck timed out after 120 seconds; the service never became healthy.",
+  "evidence_lines": [
+    6,
+    7
+  ],
+  "files": [
+    "docker-compose.yml"
+  ]
+}

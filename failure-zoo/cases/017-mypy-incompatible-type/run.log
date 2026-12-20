@@ -1,0 +1,6 @@
+2026-12-02T06:00:00.0000000Z ##[group]Run mypy src
+2026-12-02T06:00:00.1370000Z mypy src
+2026-12-02T06:00:00.2740000Z ##[endgroup]
+2026-12-02T06:00:00.4110000Z src/limits.py:22: error: Incompatible return value type (got "int | None", expected "int")  [return-value]
+2026-12-02T06:00:00.5480000Z Found 1 error in 1 file (checked 34 source files)
+2026-12-02T06:00:00.6850000Z ##[error]Process completed with exit code 1.

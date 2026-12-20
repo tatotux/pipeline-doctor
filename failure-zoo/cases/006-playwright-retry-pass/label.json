@@ -1,0 +1,14 @@
+{
+  "id": "006-playwright-retry-pass",
+  "category": "flaky_test",
+  "root_cause": "checkout.spec.ts timed out waiting for the Pay button on the first try and passed on retry; the test is flaky.",
+  "evidence_lines": [
+    5,
+    6,
+    8,
+    11
+  ],
+  "files": [
+    "e2e/checkout.spec.ts"
+  ]
+}

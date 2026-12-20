@@ -1,0 +1,13 @@
+{
+  "id": "015-ruff-unused-import",
+  "category": "lint",
+  "root_cause": "ruff reports unused imports os (F401) in src/app/main.py and json in src/app/util.py.",
+  "evidence_lines": [
+    4,
+    5
+  ],
+  "files": [
+    "src/app/main.py",
+    "src/app/util.py"
+  ]
+}

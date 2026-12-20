@@ -1,0 +1,8 @@
+2026-12-02T14:00:00.0000000Z ##[group]Run kubectl rollout status deploy/api --timeout=120s
+2026-12-02T14:00:00.1370000Z kubectl rollout status deploy/api --timeout=120s
+2026-12-02T14:00:00.2740000Z ##[endgroup]
+2026-12-02T14:00:00.4110000Z Waiting for deployment "api" rollout to finish: 0 of 3 updated replicas are available...
+2026-12-02T14:00:00.5480000Z error: deployment "api" exceeded its progress deadline
+2026-12-02T14:00:00.6850000Z api-7c9d8b6f4-x2kqp   0/1   ImagePullBackOff   0   2m
+2026-12-02T14:00:00.8220000Z   Warning  Failed  kubelet  Failed to pull image "ghcr.io/acme/api:4f2c1e9": not found
+2026-12-02T14:00:00.9590000Z ##[error]Process completed with exit code 1.

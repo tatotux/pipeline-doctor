@@ -1,0 +1,10 @@
+2026-12-01T21:00:00.0000000Z ##[group]Run make integration
+2026-12-01T21:00:00.1370000Z make integration
+2026-12-01T21:00:00.2740000Z ##[endgroup]
+2026-12-01T21:00:00.4110000Z docker compose up -d postgres
+2026-12-01T21:00:00.5480000Z tests/integration/test_orders.py::test_create_order FAILED
+2026-12-01T21:00:00.6850000Z E   psycopg.OperationalError: connection failed: Connection refused (127.0.0.1:5432)
+2026-12-01T21:00:00.8220000Z Retrying failed tests (attempt 2 of 3)
+2026-12-01T21:00:00.9590000Z tests/integration/test_orders.py::test_create_order PASSED
+2026-12-01T21:00:01.0960000Z WARNING: tests passed only after retry; marking job as failed per policy
+2026-12-01T21:00:01.2330000Z ##[error]Process completed with exit code 2.

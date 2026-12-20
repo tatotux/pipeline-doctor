@@ -1,0 +1,12 @@
+{
+  "id": "020-tsc-property-missing",
+  "category": "build",
+  "root_cause": "TypeScript build fails: 'discount' does not exist on type 'Order' in src/checkout.ts.",
+  "evidence_lines": [
+    5,
+    6
+  ],
+  "files": [
+    "src/checkout.ts"
+  ]
+}

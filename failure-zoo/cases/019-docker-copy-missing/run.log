@@ -1,0 +1,12 @@
+2026-12-02T08:00:00.0000000Z ##[group]Run docker build -t api:ci .
+2026-12-02T08:00:00.1370000Z docker build -t api:ci .
+2026-12-02T08:00:00.2740000Z ##[endgroup]
+2026-12-02T08:00:00.4110000Z #5 [2/6] WORKDIR /app
+2026-12-02T08:00:00.5480000Z #6 [3/6] COPY requirements.lock .
+2026-12-02T08:00:00.6850000Z #6 ERROR: failed to calculate checksum of ref 3f1c: "/requirements.lock": not found
+2026-12-02T08:00:00.8220000Z ------
+2026-12-02T08:00:00.9590000Z  > [3/6] COPY requirements.lock .:
+2026-12-02T08:00:01.0960000Z ------
+2026-12-02T08:00:01.2330000Z Dockerfile:4
+2026-12-02T08:00:01.3700000Z ERROR: failed to solve: failed to compute cache key: failed to calculate checksum of ref 3f1c: "/requirements.lock": not found
+2026-12-02T08:00:01.5070000Z ##[error]Process completed with exit code 1.

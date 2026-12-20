@@ -1,0 +1,16 @@
+2026-12-01T14:00:00.0000000Z ##[group]Run pytest -q
+2026-12-01T14:00:00.1370000Z pytest -q
+2026-12-01T14:00:00.2740000Z ##[endgroup]
+2026-12-01T14:00:00.4110000Z ........F.....
+2026-12-01T14:00:00.5480000Z =================================== FAILURES ===================================
+2026-12-01T14:00:00.6850000Z _____________________________ test_apply_discount ______________________________
+2026-12-01T14:00:00.8220000Z     def test_apply_discount():
+2026-12-01T14:00:00.9590000Z         cart = Cart(items=[Item(price=100.0)], coupon="SAVE10")
+2026-12-01T14:00:01.0960000Z >       assert calculate_total(cart) == 90.0
+2026-12-01T14:00:01.2330000Z E       assert 100.0 == 90.0
+2026-12-01T14:00:01.3700000Z E        +  where 100.0 = calculate_total(Cart(items=[Item(price=100.0)], coupon='SAVE10'))
+2026-12-01T14:00:01.5070000Z tests/test_pricing.py:42: AssertionError
+2026-12-01T14:00:01.6440000Z =========================== short test summary info ============================
+2026-12-01T14:00:01.7810000Z FAILED tests/test_pricing.py::test_apply_discount - assert 100.0 == 90.0
+2026-12-01T14:00:01.9180000Z 1 failed, 13 passed in 2.31s
+2026-12-01T14:00:02.0550000Z ##[error]Process completed with exit code 1.

@@ -1,0 +1,7 @@
+2026-12-02T09:00:00.0000000Z ##[group]Run npm run build
+2026-12-02T09:00:00.1370000Z > web@1.4.0 build
+2026-12-02T09:00:00.2740000Z > tsc -p tsconfig.json
+2026-12-02T09:00:00.4110000Z ##[endgroup]
+2026-12-02T09:00:00.5480000Z src/checkout.ts(57,22): error TS2339: Property 'discount' does not exist on type 'Order'.
+2026-12-02T09:00:00.6850000Z Found 1 error in src/checkout.ts:57
+2026-12-02T09:00:00.8220000Z ##[error]Process completed with exit code 2.

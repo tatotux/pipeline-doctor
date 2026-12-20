@@ -1,0 +1,12 @@
+2026-12-02T00:00:00.0000000Z ##[group]Run npm ci
+2026-12-02T00:00:00.1370000Z npm ci
+2026-12-02T00:00:00.2740000Z ##[endgroup]
+2026-12-02T00:00:00.4110000Z npm ERR! code ERESOLVE
+2026-12-02T00:00:00.5480000Z npm ERR! ERESOLVE unable to resolve dependency tree
+2026-12-02T00:00:00.6850000Z npm ERR!
+2026-12-02T00:00:00.8220000Z npm ERR! While resolving: web@1.4.0
+2026-12-02T00:00:00.9590000Z npm ERR! Found: react@19.0.0
+2026-12-02T00:00:01.0960000Z npm ERR! Could not resolve dependency:
+2026-12-02T00:00:01.2330000Z npm ERR! peer react@"^18.0.0" from @testing-library/react@14.3.1
+2026-12-02T00:00:01.3700000Z npm ERR! Fix the upstream dependency conflict, or retry with --force or --legacy-peer-deps
+2026-12-02T00:00:01.5070000Z ##[error]Process completed with exit code 1.

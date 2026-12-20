@@ -1,0 +1,10 @@
+2026-12-01T22:00:00.0000000Z ##[group]Run npx jest --ci
+2026-12-01T22:00:00.1370000Z npx jest --ci
+2026-12-01T22:00:00.2740000Z ##[endgroup]
+2026-12-01T22:00:00.4110000Z   ● notifications › shows toast for 3 seconds
+2026-12-01T22:00:00.5480000Z     Expected toast to be hidden, but it is still visible
+2026-12-01T22:00:00.6850000Z   ✓ notifications › shows toast for 3 seconds (retry 1 of 2)
+2026-12-01T22:00:00.8220000Z Test Suites: 1 flaky, 11 passed, 12 total
+2026-12-01T22:00:00.9590000Z Flaky tests detected: src/notifications.test.ts
+2026-12-01T22:00:01.0960000Z Failing build because flaky tests are not allowed on main
+2026-12-01T22:00:01.2330000Z ##[error]Process completed with exit code 1.

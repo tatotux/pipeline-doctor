@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pipeline-doctor"
+version = "0.1.0"
+description = "Diagnose failed CI runs: likely cause, evidence lines and a suggested fix."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.6"]
+
+[project.optional-dependencies]
+bedrock = ["boto3>=1.34"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+pipeline-doctor = "pipeline_doctor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "UP", "B"]
+ignore = ["E501"]  # sample log text and regexes run long on purpose

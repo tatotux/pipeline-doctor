@@ -1,0 +1,13 @@
+{
+  "id": "003-go-test-fail",
+  "category": "test_failure",
+  "root_cause": "TestParseConfig gets port 0 instead of 8080; the PORT default is no longer applied.",
+  "evidence_lines": [
+    5,
+    6,
+    8
+  ],
+  "files": [
+    "config/config_test.go"
+  ]
+}

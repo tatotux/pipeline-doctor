@@ -1,0 +1,10 @@
+2026-12-02T02:00:00.0000000Z ##[group]Run go build ./...
+2026-12-02T02:00:00.1370000Z go build ./...
+2026-12-02T02:00:00.2740000Z ##[endgroup]
+2026-12-02T02:00:00.4110000Z go: downloading github.com/acme/kit v1.2.0
+2026-12-02T02:00:00.5480000Z verifying github.com/acme/kit@v1.2.0: checksum mismatch
+2026-12-02T02:00:00.6850000Z 	downloaded: h1:Qm9vYmFyMTIzNDU2Nzg5MGFiY2RlZg==
+2026-12-02T02:00:00.8220000Z 	go.sum:     h1:ZmFrZWZha2VmYWtlZmFrZWZha2VmYQ==
+2026-12-02T02:00:00.9590000Z SECURITY ERROR
+2026-12-02T02:00:01.0960000Z This download does NOT match an earlier download recorded in go.sum.
+2026-12-02T02:00:01.2330000Z ##[error]Process completed with exit code 1.

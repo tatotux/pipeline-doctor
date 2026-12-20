@@ -1,0 +1,7 @@
+2026-12-02T13:00:00.0000000Z ##[group]Run aws s3 sync ./dist s3://acme-site-prod --delete
+2026-12-02T13:00:00.1370000Z aws s3 sync ./dist s3://acme-site-prod --delete
+2026-12-02T13:00:00.2740000Z ##[endgroup]
+2026-12-02T13:00:00.4110000Z upload: dist/index.html to s3://acme-site-prod/index.html
+2026-12-02T13:00:00.5480000Z upload failed: dist/app.js to s3://acme-site-prod/app.js An error occurred (ExpiredToken) when calling the PutObject operation: The provided token has expired.
+2026-12-02T13:00:00.6850000Z fatal error: An error occurred (ExpiredToken) when calling the PutObject operation: The provided token has expired.
+2026-12-02T13:00:00.8220000Z ##[error]Process completed with exit code 1.

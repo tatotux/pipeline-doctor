@@ -1,0 +1,13 @@
+2026-12-01T19:00:00.0000000Z ##[group]Run npx playwright test --retries=2
+2026-12-01T19:00:00.1370000Z npx playwright test --retries=2
+2026-12-01T19:00:00.2740000Z ##[endgroup]
+2026-12-01T19:00:00.4110000Z Running 24 tests using 4 workers
+2026-12-01T19:00:00.5480000Z   ✘  [chromium] › e2e/checkout.spec.ts:31:5 › checkout › pays with saved card (30.0s)
+2026-12-01T19:00:00.6850000Z     TimeoutError: locator.click: Timeout 30000ms exceeded.
+2026-12-01T19:00:00.8220000Z     waiting for getByRole('button', { name: 'Pay' })
+2026-12-01T19:00:00.9590000Z   ✓  [chromium] › e2e/checkout.spec.ts:31:5 › checkout › pays with saved card (retry #1) (4.2s)
+2026-12-01T19:00:01.0960000Z   1 failed
+2026-12-01T19:00:01.2330000Z   1 flaky
+2026-12-01T19:00:01.3700000Z     [chromium] › e2e/checkout.spec.ts:31:5 › checkout › pays with saved card
+2026-12-01T19:00:01.5070000Z   23 passed (1.4m)
+2026-12-01T19:00:01.6440000Z ##[error]Process completed with exit code 1.

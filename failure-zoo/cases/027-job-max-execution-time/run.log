@@ -1,0 +1,7 @@
+2026-12-02T16:00:00.0000000Z ##[group]Run npx playwright test
+2026-12-02T16:00:00.1370000Z npx playwright test
+2026-12-02T16:00:00.2740000Z ##[endgroup]
+2026-12-02T16:00:00.4110000Z Running 180 tests using 2 workers
+2026-12-02T16:00:00.5480000Z   [chromium] › e2e/reports.spec.ts:12:3 › reports › exports CSV
+2026-12-02T16:00:00.6850000Z ##[error]The job running on runner GitHub Actions 7 has exceeded the maximum execution time of 30 minutes.
+2026-12-02T16:00:00.8220000Z ##[error]The operation was canceled.

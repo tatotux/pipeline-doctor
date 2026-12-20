@@ -1,0 +1,7 @@
+2026-12-02T17:00:00.0000000Z ##[group]Run ./scripts/wait-for-healthy.sh api 120
+2026-12-02T17:00:00.1370000Z ./scripts/wait-for-healthy.sh api 120
+2026-12-02T17:00:00.2740000Z ##[endgroup]
+2026-12-02T17:00:00.4110000Z waiting for api... (status: starting)
+2026-12-02T17:00:00.5480000Z waiting for api... (status: starting)
+2026-12-02T17:00:00.6850000Z timeout: api did not become healthy within 120s (last status: unhealthy)
+2026-12-02T17:00:00.8220000Z ##[error]Process completed with exit code 124.

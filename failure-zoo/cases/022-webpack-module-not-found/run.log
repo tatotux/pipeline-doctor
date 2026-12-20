@@ -1,0 +1,8 @@
+2026-12-02T11:00:00.0000000Z ##[group]Run npm run build
+2026-12-02T11:00:00.1370000Z > site@2.0.0 build
+2026-12-02T11:00:00.2740000Z > webpack --mode production
+2026-12-02T11:00:00.4110000Z ##[endgroup]
+2026-12-02T11:00:00.5480000Z ERROR in ./src/index.js 4:0-41
+2026-12-02T11:00:00.6850000Z Module not found: Error: Can't resolve './components/Header' in '/home/runner/work/site/site/src'
+2026-12-02T11:00:00.8220000Z webpack 5.97.1 compiled with 1 error in 6211 ms
+2026-12-02T11:00:00.9590000Z ##[error]Process completed with exit code 1.

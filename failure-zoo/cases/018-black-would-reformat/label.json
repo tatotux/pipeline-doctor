@@ -1,0 +1,12 @@
+{
+  "id": "018-black-would-reformat",
+  "category": "lint",
+  "root_cause": "black --check would reformat src/report.py; the file was committed without formatting.",
+  "evidence_lines": [
+    4,
+    6
+  ],
+  "files": [
+    "src/report.py"
+  ]
+}

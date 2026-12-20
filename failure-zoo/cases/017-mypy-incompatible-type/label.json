@@ -1,0 +1,12 @@
+{
+  "id": "017-mypy-incompatible-type",
+  "category": "lint",
+  "root_cause": "mypy: get_limit returns Optional[int] but is declared to return int in src/limits.py.",
+  "evidence_lines": [
+    4,
+    5
+  ],
+  "files": [
+    "src/limits.py"
+  ]
+}

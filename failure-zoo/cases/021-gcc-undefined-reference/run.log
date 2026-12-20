@@ -1,0 +1,10 @@
+2026-12-02T10:00:00.0000000Z ##[group]Run cmake --build build
+2026-12-02T10:00:00.1370000Z cmake --build build
+2026-12-02T10:00:00.2740000Z ##[endgroup]
+2026-12-02T10:00:00.4110000Z [ 50%] Building C object CMakeFiles/fw.dir/src/protocol.c.o
+2026-12-02T10:00:00.5480000Z [100%] Linking C executable fw
+2026-12-02T10:00:00.6850000Z /usr/bin/ld: CMakeFiles/fw.dir/src/protocol.c.o: in function `frame_checksum':
+2026-12-02T10:00:00.8220000Z protocol.c:(.text+0x4a): undefined reference to `crc16_ccitt'
+2026-12-02T10:00:00.9590000Z collect2: error: ld returned 1 exit status
+2026-12-02T10:00:01.0960000Z gmake[2]: *** [CMakeFiles/fw.dir/build.make:97: fw] Error 1
+2026-12-02T10:00:01.2330000Z ##[error]Process completed with exit code 2.

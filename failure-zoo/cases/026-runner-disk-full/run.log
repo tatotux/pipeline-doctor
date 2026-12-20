@@ -1,0 +1,8 @@
+2026-12-02T15:00:00.0000000Z ##[group]Run docker compose pull
+2026-12-02T15:00:00.1370000Z docker compose pull
+2026-12-02T15:00:00.2740000Z ##[endgroup]
+2026-12-02T15:00:00.4110000Z  db Pulling
+2026-12-02T15:00:00.5480000Z  api Pulling
+2026-12-02T15:00:00.6850000Z failed to register layer: write /var/lib/docker/overlay2/9a1f/diff/usr/lib/libLLVM.so: no space left on device
+2026-12-02T15:00:00.8220000Z ##[warning]You are running out of disk space. The runner will stop working when the machine runs out of disk space. Free space left: 42 MB
+2026-12-02T15:00:00.9590000Z ##[error]Process completed with exit code 18.

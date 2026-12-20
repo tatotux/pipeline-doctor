@@ -1,0 +1,13 @@
+2026-12-02T01:00:00.0000000Z ##[group]Run python -m pytest
+2026-12-02T01:00:00.1370000Z python -m pytest
+2026-12-02T01:00:00.2740000Z ##[endgroup]
+2026-12-02T01:00:00.4110000Z ==================================== ERRORS ====================================
+2026-12-02T01:00:00.5480000Z _______________________ ERROR collecting tests/test_client.py ___________________
+2026-12-02T01:00:00.6850000Z tests/test_client.py:3: in <module>
+2026-12-02T01:00:00.8220000Z     from src.client import fetch
+2026-12-02T01:00:00.9590000Z src/client.py:1: in <module>
+2026-12-02T01:00:01.0960000Z     import httpx
+2026-12-02T01:00:01.2330000Z E   ModuleNotFoundError: No module named 'httpx'
+2026-12-02T01:00:01.3700000Z =========================== short test summary info ============================
+2026-12-02T01:00:01.5070000Z ERROR tests/test_client.py - ModuleNotFoundError: No module named 'httpx'
+2026-12-02T01:00:01.6440000Z ##[error]Process completed with exit code 2.
