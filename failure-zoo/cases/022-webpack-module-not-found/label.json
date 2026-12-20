@@ -1,0 +1,12 @@
+{
+  "id": "022-webpack-module-not-found",
+  "category": "build",
+  "root_cause": "src/index.js imports './components/Header' but the file was renamed to SiteHeader.",
+  "evidence_lines": [
+    5,
+    6
+  ],
+  "files": [
+    "src/index.js"
+  ]
+}

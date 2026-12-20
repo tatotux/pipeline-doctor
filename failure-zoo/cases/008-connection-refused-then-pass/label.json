@@ -1,0 +1,13 @@
+{
+  "id": "008-connection-refused-then-pass",
+  "category": "flaky_test",
+  "root_cause": "The integration test ran before Postgres accepted connections; it failed with connection refused and passed when retried.",
+  "evidence_lines": [
+    5,
+    6,
+    8
+  ],
+  "files": [
+    "tests/integration/test_orders.py"
+  ]
+}

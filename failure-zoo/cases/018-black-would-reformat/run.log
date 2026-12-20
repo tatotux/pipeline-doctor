@@ -1,0 +1,7 @@
+2026-12-02T07:00:00.0000000Z ##[group]Run black --check .
+2026-12-02T07:00:00.1370000Z black --check .
+2026-12-02T07:00:00.2740000Z ##[endgroup]
+2026-12-02T07:00:00.4110000Z would reformat src/report.py
+2026-12-02T07:00:00.5480000Z Oh no! 💥 💔 💥
+2026-12-02T07:00:00.6850000Z 1 file would be reformatted, 41 files would be left unchanged.
+2026-12-02T07:00:00.8220000Z ##[error]Process completed with exit code 1.

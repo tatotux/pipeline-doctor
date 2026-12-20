@@ -1,0 +1,10 @@
+{
+  "id": "026-runner-disk-full",
+  "category": "infra",
+  "root_cause": "The runner ran out of disk space while pulling Docker images.",
+  "evidence_lines": [
+    6,
+    7
+  ],
+  "files": []
+}

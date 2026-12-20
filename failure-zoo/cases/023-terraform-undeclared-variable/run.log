@@ -1,0 +1,9 @@
+2026-12-02T12:00:00.0000000Z ##[group]Run terraform plan -input=false
+2026-12-02T12:00:00.1370000Z terraform plan -input=false
+2026-12-02T12:00:00.2740000Z ##[endgroup]
+2026-12-02T12:00:00.4110000Z Error: Reference to undeclared input variable
+2026-12-02T12:00:00.5480000Z   on main.tf line 31, in resource "aws_sqs_queue" "jobs":
+2026-12-02T12:00:00.6850000Z   31:   name = var.queue_name
+2026-12-02T12:00:00.8220000Z An input variable with the name "queue_name" has not been declared.
+2026-12-02T12:00:00.9590000Z ##[error]Terraform exited with code 1.
+2026-12-02T12:00:01.0960000Z ##[error]Process completed with exit code 1.

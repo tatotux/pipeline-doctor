@@ -1,0 +1,13 @@
+{
+  "id": "019-docker-copy-missing",
+  "category": "build",
+  "root_cause": "The Dockerfile copies requirements.lock, which is not in the build context (it was renamed).",
+  "evidence_lines": [
+    6,
+    10,
+    11
+  ],
+  "files": [
+    "Dockerfile"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "013-go-checksum-mismatch",
+  "category": "dependency",
+  "root_cause": "go.sum has a checksum for github.com/acme/kit v1.2.0 that does not match the downloaded module.",
+  "evidence_lines": [
+    5,
+    6,
+    7
+  ],
+  "files": [
+    "go.sum"
+  ]
+}

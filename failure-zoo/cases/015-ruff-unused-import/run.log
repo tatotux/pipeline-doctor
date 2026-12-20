@@ -1,0 +1,8 @@
+2026-12-02T04:00:00.0000000Z ##[group]Run ruff check .
+2026-12-02T04:00:00.1370000Z ruff check .
+2026-12-02T04:00:00.2740000Z ##[endgroup]
+2026-12-02T04:00:00.4110000Z src/app/main.py:3:8: F401 [*] `os` imported but unused
+2026-12-02T04:00:00.5480000Z src/app/util.py:1:8: F401 [*] `json` imported but unused
+2026-12-02T04:00:00.6850000Z Found 2 errors.
+2026-12-02T04:00:00.8220000Z [*] 2 fixable with the `--fix` option.
+2026-12-02T04:00:00.9590000Z ##[error]Process completed with exit code 1.

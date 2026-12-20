@@ -1,0 +1,16 @@
+{
+  "id": "001-pytest-assertion",
+  "category": "test_failure",
+  "root_cause": "test_apply_discount expects 90.0 but calculate_total returns 100.0; the discount is not applied.",
+  "evidence_lines": [
+    9,
+    10,
+    11,
+    12,
+    14
+  ],
+  "files": [
+    "tests/test_pricing.py",
+    "src/shop/pricing.py"
+  ]
+}

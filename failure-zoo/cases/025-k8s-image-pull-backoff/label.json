@@ -1,0 +1,13 @@
+{
+  "id": "025-k8s-image-pull-backoff",
+  "category": "infra",
+  "root_cause": "The deploy rolled out image api:4f2c1e9, which was never pushed to the registry; pods are in ImagePullBackOff.",
+  "evidence_lines": [
+    5,
+    6,
+    7
+  ],
+  "files": [
+    "k8s/deployment.yaml"
+  ]
+}

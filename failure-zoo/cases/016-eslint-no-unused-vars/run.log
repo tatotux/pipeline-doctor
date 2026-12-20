@@ -1,0 +1,8 @@
+2026-12-02T05:00:00.0000000Z ##[group]Run npm run lint
+2026-12-02T05:00:00.1370000Z > web@1.4.0 lint
+2026-12-02T05:00:00.2740000Z > eslint . --max-warnings 0
+2026-12-02T05:00:00.4110000Z ##[endgroup]
+2026-12-02T05:00:00.5480000Z /home/runner/work/web/web/src/cart.ts
+2026-12-02T05:00:00.6850000Z   14:9  error  'tmp' is assigned a value but never used  @typescript-eslint/no-unused-vars
+2026-12-02T05:00:00.8220000Z ✖ 1 problem (1 error, 0 warnings)
+2026-12-02T05:00:00.9590000Z ##[error]Process completed with exit code 1.

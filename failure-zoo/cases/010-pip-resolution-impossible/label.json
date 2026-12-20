@@ -1,0 +1,15 @@
+{
+  "id": "010-pip-resolution-impossible",
+  "category": "dependency",
+  "root_cause": "requirements.txt pins pydantic==1.10.13 but fastapi 0.115 needs pydantic 2; pip cannot resolve the set.",
+  "evidence_lines": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "files": [
+    "requirements.txt"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "016-eslint-no-unused-vars",
+  "category": "lint",
+  "root_cause": "ESLint fails on an unused variable 'tmp' in src/cart.ts.",
+  "evidence_lines": [
+    5,
+    6,
+    7
+  ],
+  "files": [
+    "src/cart.ts"
+  ]
+}

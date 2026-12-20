@@ -1,0 +1,15 @@
+{
+  "id": "011-npm-eresolve",
+  "category": "dependency",
+  "root_cause": "react was bumped to 19 but @testing-library/react 14 has a peer dependency on react 18.",
+  "evidence_lines": [
+    4,
+    5,
+    8,
+    9,
+    10
+  ],
+  "files": [
+    "package.json"
+  ]
+}

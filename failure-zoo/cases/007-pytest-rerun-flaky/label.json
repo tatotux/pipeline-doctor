@@ -1,0 +1,14 @@
+{
+  "id": "007-pytest-rerun-flaky",
+  "category": "flaky_test",
+  "root_cause": "test_cache_expiry fails intermittently on timing (sleep-based) and passed on rerun.",
+  "evidence_lines": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "files": [
+    "tests/test_cache.py"
+  ]
+}

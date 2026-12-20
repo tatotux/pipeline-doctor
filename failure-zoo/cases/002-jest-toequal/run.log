@@ -1,0 +1,17 @@
+2026-12-01T15:00:00.0000000Z ##[group]Run npm test -- --ci
+2026-12-01T15:00:00.1370000Z > web@1.4.0 test
+2026-12-01T15:00:00.2740000Z > jest --ci
+2026-12-01T15:00:00.4110000Z ##[endgroup]
+2026-12-01T15:00:00.5480000Z PASS src/api/client.test.ts
+2026-12-01T15:00:00.6850000Z FAIL src/utils/format.test.ts
+2026-12-01T15:00:00.8220000Z   ● formatUser › capitalizes first and last name
+2026-12-01T15:00:00.9590000Z     expect(received).toEqual(expected) // deep equality
+2026-12-01T15:00:01.0960000Z     Expected: "Doe, Jane"
+2026-12-01T15:00:01.2330000Z     Received: "doe, jane"
+2026-12-01T15:00:01.3700000Z       12 |   it('capitalizes first and last name', () => {
+2026-12-01T15:00:01.5070000Z     > 13 |     expect(formatUser({ first: 'jane', last: 'doe' })).toEqual('Doe, Jane');
+2026-12-01T15:00:01.6440000Z          |                                                        ^
+2026-12-01T15:00:01.7810000Z       at Object.<anonymous> (src/utils/format.test.ts:13:56)
+2026-12-01T15:00:01.9180000Z Test Suites: 1 failed, 7 passed, 8 total
+2026-12-01T15:00:02.0550000Z Tests:       1 failed, 52 passed, 53 total
+2026-12-01T15:00:02.1920000Z ##[error]Process completed with exit code 1.

@@ -1,0 +1,9 @@
+2026-12-02T03:00:00.0000000Z ##[group]Run mvn -B package
+2026-12-02T03:00:00.1370000Z mvn -B package
+2026-12-02T03:00:00.2740000Z ##[endgroup]
+2026-12-02T03:00:00.4110000Z [INFO] Building orders 1.0.0
+2026-12-02T03:00:00.5480000Z [ERROR] Failed to execute goal on project orders: Could not resolve dependencies for project com.acme:orders:jar:1.0.0
+2026-12-02T03:00:00.6850000Z [ERROR] Could not find artifact com.acme:billing-client:jar:2.4.0 in central (https://repo.maven.apache.org/maven2)
+2026-12-02T03:00:00.8220000Z [ERROR] -> [Help 1]
+2026-12-02T03:00:00.9590000Z [INFO] BUILD FAILURE
+2026-12-02T03:00:01.0960000Z ##[error]Process completed with exit code 1.

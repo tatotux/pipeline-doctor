@@ -1,0 +1,15 @@
+{
+  "id": "004-pytest-keyerror-fixture",
+  "category": "test_failure",
+  "root_cause": "The user_payload fixture no longer includes 'email', so test_create_user raises KeyError.",
+  "evidence_lines": [
+    9,
+    10,
+    11,
+    13
+  ],
+  "files": [
+    "tests/conftest.py",
+    "tests/test_users.py"
+  ]
+}

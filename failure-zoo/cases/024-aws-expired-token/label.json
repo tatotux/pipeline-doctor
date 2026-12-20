@@ -1,0 +1,12 @@
+{
+  "id": "024-aws-expired-token",
+  "category": "infra",
+  "root_cause": "The AWS session token used by the deploy step expired; the OIDC role session is too short for the job.",
+  "evidence_lines": [
+    5,
+    6
+  ],
+  "files": [
+    ".github/workflows/deploy.yml"
+  ]
+}

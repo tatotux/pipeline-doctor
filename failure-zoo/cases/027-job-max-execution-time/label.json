@@ -1,0 +1,12 @@
+{
+  "id": "027-job-max-execution-time",
+  "category": "timeout",
+  "root_cause": "The e2e job hit its 30-minute timeout-minutes limit and was cancelled.",
+  "evidence_lines": [
+    6,
+    7
+  ],
+  "files": [
+    ".github/workflows/e2e.yml"
+  ]
+}

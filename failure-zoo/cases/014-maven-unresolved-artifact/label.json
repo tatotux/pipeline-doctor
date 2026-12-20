@@ -1,0 +1,12 @@
+{
+  "id": "014-maven-unresolved-artifact",
+  "category": "dependency",
+  "root_cause": "com.acme:billing-client:2.4.0 is not in the configured repositories; the version may not be published.",
+  "evidence_lines": [
+    5,
+    6
+  ],
+  "files": [
+    "pom.xml"
+  ]
+}

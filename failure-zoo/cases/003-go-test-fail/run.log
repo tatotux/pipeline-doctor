@@ -1,0 +1,11 @@
+2026-12-01T16:00:00.0000000Z ##[group]Run go test ./...
+2026-12-01T16:00:00.1370000Z go test ./...
+2026-12-01T16:00:00.2740000Z ##[endgroup]
+2026-12-01T16:00:00.4110000Z ok  	example.com/svc/api	0.412s
+2026-12-01T16:00:00.5480000Z --- FAIL: TestParseConfig (0.00s)
+2026-12-01T16:00:00.6850000Z     config_test.go:27: expected port 8080, got 0
+2026-12-01T16:00:00.8220000Z FAIL
+2026-12-01T16:00:00.9590000Z FAIL	example.com/svc/config	0.009s
+2026-12-01T16:00:01.0960000Z ok  	example.com/svc/store	1.104s
+2026-12-01T16:00:01.2330000Z FAIL
+2026-12-01T16:00:01.3700000Z ##[error]Process completed with exit code 1.

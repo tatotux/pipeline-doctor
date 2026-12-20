@@ -1,0 +1,14 @@
+2026-12-01T18:00:00.0000000Z ##[group]Run mvn -B test
+2026-12-01T18:00:00.1370000Z mvn -B test
+2026-12-01T18:00:00.2740000Z ##[endgroup]
+2026-12-01T18:00:00.4110000Z [INFO] Running com.acme.InvoiceServiceTest
+2026-12-01T18:00:00.5480000Z [ERROR] Tests run: 6, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.214 s <<< FAILURE! - in com.acme.InvoiceServiceTest
+2026-12-01T18:00:00.6850000Z [ERROR] totalIncludesTax  Time elapsed: 0.012 s  <<< FAILURE!
+2026-12-01T18:00:00.8220000Z org.opentest4j.AssertionFailedError: expected: <112.00> but was: <100.00>
+2026-12-01T18:00:00.9590000Z 	at com.acme.InvoiceServiceTest.totalIncludesTax(InvoiceServiceTest.java:48)
+2026-12-01T18:00:01.0960000Z [INFO] Results:
+2026-12-01T18:00:01.2330000Z [ERROR] Failures:
+2026-12-01T18:00:01.3700000Z [ERROR]   InvoiceServiceTest.totalIncludesTax:48 expected: <112.00> but was: <100.00>
+2026-12-01T18:00:01.5070000Z [ERROR] Tests run: 41, Failures: 1, Errors: 0, Skipped: 0
+2026-12-01T18:00:01.6440000Z [INFO] BUILD FAILURE
+2026-12-01T18:00:01.7810000Z ##[error]Process completed with exit code 1.

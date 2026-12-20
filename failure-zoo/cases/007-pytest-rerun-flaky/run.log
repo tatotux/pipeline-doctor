@@ -1,0 +1,10 @@
+2026-12-01T20:00:00.0000000Z ##[group]Run pytest -q --reruns 2
+2026-12-01T20:00:00.1370000Z pytest -q --reruns 2
+2026-12-01T20:00:00.2740000Z ##[endgroup]
+2026-12-01T20:00:00.4110000Z ....R.
+2026-12-01T20:00:00.5480000Z tests/test_cache.py::test_cache_expiry RERUN
+2026-12-01T20:00:00.6850000Z tests/test_cache.py::test_cache_expiry PASSED
+2026-12-01T20:00:00.8220000Z E       assert cache.get("k") is None  # expired after 0.1s sleep
+2026-12-01T20:00:00.9590000Z 5 passed, 1 rerun in 3.88s
+2026-12-01T20:00:01.0960000Z Reruns are not allowed on protected branches; failing the job
+2026-12-01T20:00:01.2330000Z ##[error]Process completed with exit code 1.

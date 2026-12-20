@@ -1,0 +1,14 @@
+{
+  "id": "009-jest-retry-flaky",
+  "category": "flaky_test",
+  "root_cause": "notifications.test.ts depends on real timers and failed once, then passed on retry.",
+  "evidence_lines": [
+    4,
+    5,
+    6,
+    8
+  ],
+  "files": [
+    "src/notifications.test.ts"
+  ]
+}

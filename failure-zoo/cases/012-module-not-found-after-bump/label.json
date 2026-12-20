@@ -1,0 +1,15 @@
+{
+  "id": "012-module-not-found-after-bump",
+  "category": "dependency",
+  "root_cause": "httpx was removed from requirements in the last bump but src/client.py still imports it.",
+  "evidence_lines": [
+    8,
+    9,
+    10,
+    12
+  ],
+  "files": [
+    "src/client.py",
+    "requirements.txt"
+  ]
+}
