@@ -1,0 +1,6 @@
+{
+  "summary": "Removed the unused variable flagged by ESLint.",
+  "files": [
+    "src/cart.ts"
+  ]
+}

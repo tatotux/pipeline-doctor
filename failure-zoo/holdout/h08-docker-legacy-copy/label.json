@@ -1,0 +1,15 @@
+{
+  "id": "h08-docker-legacy-copy",
+  "category": "build",
+  "root_cause": "The Dockerfile copies config/settings.prod.yaml, which is excluded by .dockerignore.",
+  "evidence_lines": [
+    5
+  ],
+  "files": [
+    "Dockerfile",
+    ".dockerignore"
+  ],
+  "similar_to": [
+    "019-docker-copy-missing"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "h07-golangci-lint",
+  "category": "lint",
+  "root_cause": "golangci-lint flags an unchecked error from Close in store/file.go.",
+  "evidence_lines": [
+    4,
+    7
+  ],
+  "files": [
+    "store/file.go"
+  ],
+  "similar_to": [
+    "016-eslint-no-unused-vars",
+    "015-ruff-unused-import"
+  ]
+}

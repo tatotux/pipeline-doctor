@@ -1,0 +1,16 @@
+{
+  "id": "h04-poetry-solver",
+  "category": "dependency",
+  "root_cause": "pyproject pins boto3 1.28 but the new aws-lambda-powertools needs a newer botocore; Poetry cannot solve.",
+  "evidence_lines": [
+    6,
+    7,
+    8
+  ],
+  "files": [
+    "pyproject.toml"
+  ],
+  "similar_to": [
+    "010-pip-resolution-impossible"
+  ]
+}

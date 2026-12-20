@@ -1,0 +1,6 @@
+{
+  "summary": "Restored capitalization of first and last name in formatUser.",
+  "files": [
+    "src/utils/format.ts"
+  ]
+}

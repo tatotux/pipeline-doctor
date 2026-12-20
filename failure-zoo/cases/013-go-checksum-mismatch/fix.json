@@ -1,0 +1,6 @@
+{
+  "summary": "Re-tagged the module upstream and refreshed go.sum with go mod tidy after confirming the new hash.",
+  "files": [
+    "go.sum"
+  ]
+}

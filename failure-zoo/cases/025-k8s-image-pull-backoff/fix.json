@@ -1,0 +1,6 @@
+{
+  "summary": "Made the deploy job depend on the image push job so the tag exists before rollout.",
+  "files": [
+    ".github/workflows/deploy.yml"
+  ]
+}

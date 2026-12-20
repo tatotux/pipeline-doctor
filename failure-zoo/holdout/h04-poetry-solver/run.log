@@ -1,0 +1,9 @@
+2026-12-15T12:00:00.0000000Z ##[group]Run poetry install --no-interaction
+2026-12-15T12:00:00.1370000Z poetry install --no-interaction
+2026-12-15T12:00:00.2740000Z ##[endgroup]
+2026-12-15T12:00:00.4110000Z Updating dependencies
+2026-12-15T12:00:00.5480000Z Resolving dependencies...
+2026-12-15T12:00:00.6850000Z Because aws-lambda-powertools (3.4.0) depends on botocore (>=1.35)
+2026-12-15T12:00:00.8220000Z  and boto3 (1.28.0) depends on botocore (>=1.31.0,<1.32.0), aws-lambda-powertools (3.4.0) is incompatible with boto3 (1.28.0).
+2026-12-15T12:00:00.9590000Z So, because app depends on both boto3 (1.28.0) and aws-lambda-powertools (3.4.0), version solving failed.
+2026-12-15T12:00:01.0960000Z ##[error]Process completed with exit code 1.

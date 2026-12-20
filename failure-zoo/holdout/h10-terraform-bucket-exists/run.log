@@ -1,0 +1,9 @@
+2026-12-15T18:00:00.0000000Z ##[group]Run terraform apply -auto-approve
+2026-12-15T18:00:00.1370000Z terraform apply -auto-approve
+2026-12-15T18:00:00.2740000Z ##[endgroup]
+2026-12-15T18:00:00.4110000Z aws_s3_bucket.artifacts: Creating...
+2026-12-15T18:00:00.5480000Z Error: creating S3 Bucket (acme-artifacts): BucketAlreadyExists
+2026-12-15T18:00:00.6850000Z   with aws_s3_bucket.artifacts,
+2026-12-15T18:00:00.8220000Z   on s3.tf line 1, in resource "aws_s3_bucket" "artifacts":
+2026-12-15T18:00:00.9590000Z ##[error]Terraform exited with code 1.
+2026-12-15T18:00:01.0960000Z ##[error]Process completed with exit code 1.

@@ -1,0 +1,7 @@
+{
+  "summary": "Ran the formatter and added a pre-commit hook so unformatted files are caught before CI.",
+  "files": [
+    "src/report.py",
+    ".pre-commit-config.yaml"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "summary": "Added the missing package back to requirements after the dependency bump removed it.",
+  "files": [
+    "requirements.txt"
+  ]
+}

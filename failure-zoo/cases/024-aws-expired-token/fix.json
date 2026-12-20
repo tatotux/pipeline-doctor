@@ -1,0 +1,7 @@
+{
+  "summary": "Raised the OIDC role session duration and split the deploy so long uploads run first.",
+  "files": [
+    ".github/workflows/deploy.yml",
+    "infra/iam.tf"
+  ]
+}

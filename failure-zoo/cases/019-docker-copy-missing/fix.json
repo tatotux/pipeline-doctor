@@ -1,0 +1,6 @@
+{
+  "summary": "Updated the Dockerfile COPY to the renamed lock file.",
+  "files": [
+    "Dockerfile"
+  ]
+}

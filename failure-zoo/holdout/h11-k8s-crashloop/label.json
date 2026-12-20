@@ -1,0 +1,15 @@
+{
+  "id": "h11-k8s-crashloop",
+  "category": "infra",
+  "root_cause": "The new api pods crash on start (CrashLoopBackOff), so the rollout never completes.",
+  "evidence_lines": [
+    5,
+    6
+  ],
+  "files": [
+    "k8s/deployment.yaml"
+  ],
+  "similar_to": [
+    "025-k8s-image-pull-backoff"
+  ]
+}

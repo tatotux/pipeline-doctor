@@ -1,0 +1,19 @@
+{
+  "id": "h01-rspec-expectation",
+  "category": "test_failure",
+  "root_cause": "Order#total returns 100 but the spec expects 110 with shipping; shipping is not added.",
+  "evidence_lines": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "files": [
+    "spec/models/order_spec.rb"
+  ],
+  "similar_to": [
+    "001-pytest-assertion",
+    "005-junit-assertion"
+  ]
+}

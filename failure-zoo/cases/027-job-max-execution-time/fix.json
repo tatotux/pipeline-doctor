@@ -1,0 +1,6 @@
+{
+  "summary": "Sharded the end-to-end suite across four parallel jobs.",
+  "files": [
+    ".github/workflows/e2e.yml"
+  ]
+}

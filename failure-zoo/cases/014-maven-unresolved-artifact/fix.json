@@ -1,0 +1,6 @@
+{
+  "summary": "Pinned the dependency to a version that is published, and added the internal repository to the pom.",
+  "files": [
+    "pom.xml"
+  ]
+}

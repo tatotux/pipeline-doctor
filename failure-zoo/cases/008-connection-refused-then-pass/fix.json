@@ -1,0 +1,7 @@
+{
+  "summary": "Added a Postgres healthcheck and made the test job wait for it before running integration tests.",
+  "files": [
+    "docker-compose.yml",
+    "Makefile"
+  ]
+}

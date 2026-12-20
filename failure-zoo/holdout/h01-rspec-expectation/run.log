@@ -1,0 +1,13 @@
+2026-12-15T09:00:00.0000000Z ##[group]Run bundle exec rspec
+2026-12-15T09:00:00.1370000Z bundle exec rspec
+2026-12-15T09:00:00.2740000Z ##[endgroup]
+2026-12-15T09:00:00.4110000Z ..F.....
+2026-12-15T09:00:00.5480000Z Failures:
+2026-12-15T09:00:00.6850000Z   1) Order#total includes shipping
+2026-12-15T09:00:00.8220000Z      Failure/Error: expect(order.total).to eq(110)
+2026-12-15T09:00:00.9590000Z        expected: 110
+2026-12-15T09:00:01.0960000Z             got: 100
+2026-12-15T09:00:01.2330000Z      # ./spec/models/order_spec.rb:14:in `block (3 levels) in <top (required)>'
+2026-12-15T09:00:01.3700000Z Finished in 0.4 seconds
+2026-12-15T09:00:01.5070000Z 8 examples, 1 failure
+2026-12-15T09:00:01.6440000Z ##[error]Process completed with exit code 1.

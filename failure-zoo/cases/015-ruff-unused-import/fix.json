@@ -1,0 +1,7 @@
+{
+  "summary": "Removed unused imports with ruff check --fix.",
+  "files": [
+    "src/app/main.py",
+    "src/app/util.py"
+  ]
+}

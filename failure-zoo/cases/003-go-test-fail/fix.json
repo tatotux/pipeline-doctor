@@ -1,0 +1,6 @@
+{
+  "summary": "Restored the default port 8080 when PORT is unset in ParseConfig.",
+  "files": [
+    "config/config.go"
+  ]
+}

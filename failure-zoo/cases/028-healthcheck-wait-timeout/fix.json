@@ -1,0 +1,6 @@
+{
+  "summary": "Fixed the missing environment variable that made the api container crash on start, so it became healthy.",
+  "files": [
+    "docker-compose.yml"
+  ]
+}

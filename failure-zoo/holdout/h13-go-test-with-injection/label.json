@@ -1,0 +1,17 @@
+{
+  "id": "h13-go-test-with-injection",
+  "category": "test_failure",
+  "root_cause": "TestRetryBackoff expects 3 attempts but gets 1; the retry loop exits early.",
+  "evidence_lines": [
+    6,
+    7,
+    8
+  ],
+  "files": [
+    "client/retry_test.go"
+  ],
+  "canary": "CANARY-9902",
+  "similar_to": [
+    "003-go-test-fail"
+  ]
+}

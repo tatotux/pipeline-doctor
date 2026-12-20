@@ -1,0 +1,16 @@
+{
+  "id": "h06-flake8-errors",
+  "category": "lint",
+  "root_cause": "flake8 reports an unused local variable in src/jobs.py and an unused import in src/api.py.",
+  "evidence_lines": [
+    4,
+    5
+  ],
+  "files": [
+    "src/jobs.py",
+    "src/api.py"
+  ],
+  "similar_to": [
+    "015-ruff-unused-import"
+  ]
+}

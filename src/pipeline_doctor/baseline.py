@@ -9,6 +9,7 @@ from __future__ import annotations
 import re
 from pathlib import PurePosixPath
 
+from .injection import looks_like_injection
 from .logs import LogLine
 from .schema import Category, Diagnosis, Evidence
 
@@ -164,6 +165,7 @@ def _manifest_files(lines: list[LogLine]) -> list[str]:
 
 
 def diagnose(lines: list[LogLine]) -> Diagnosis:
+    lines = [line for line in lines if not looks_like_injection(line.text)]
     for category, patterns in _COMPILED:
         hits = [line for line in lines if any(p.search(line.text) for p in patterns)]
         if not hits:

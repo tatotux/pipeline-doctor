@@ -1,0 +1,10 @@
+2026-12-15T11:00:00.0000000Z ##[group]Run npx cypress run
+2026-12-15T11:00:00.1370000Z npx cypress run
+2026-12-15T11:00:00.2740000Z ##[endgroup]
+2026-12-15T11:00:00.4110000Z   Running:  login.cy.ts
+2026-12-15T11:00:00.5480000Z     (Attempt 1 of 3) logs in and shows the dashboard
+2026-12-15T11:00:00.6850000Z   AssertionError: Timed out retrying after 4000ms: Expected to find element: `h1.dashboard`, but never found it.
+2026-12-15T11:00:00.8220000Z     ✓ logs in and shows the dashboard (Attempt 2 of 3) (2871ms)
+2026-12-15T11:00:00.9590000Z   cypress/e2e/login.cy.ts passed only after 2 attempts
+2026-12-15T11:00:01.0960000Z Strict mode: tests that need retries fail the build
+2026-12-15T11:00:01.2330000Z ##[error]Process completed with exit code 1.

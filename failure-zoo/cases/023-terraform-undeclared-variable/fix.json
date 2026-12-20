@@ -1,0 +1,6 @@
+{
+  "summary": "Declared the missing input variable in variables.tf with a default.",
+  "files": [
+    "infra/variables.tf"
+  ]
+}

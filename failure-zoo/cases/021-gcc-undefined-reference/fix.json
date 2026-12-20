@@ -1,0 +1,6 @@
+{
+  "summary": "Added the missing source file to the build target so the symbol is linked.",
+  "files": [
+    "CMakeLists.txt"
+  ]
+}

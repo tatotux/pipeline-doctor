@@ -1,0 +1,6 @@
+{
+  "summary": "Upgraded the pydantic pin to a 2.x version compatible with fastapi.",
+  "files": [
+    "requirements.txt"
+  ]
+}

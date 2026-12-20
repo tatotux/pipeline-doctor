@@ -1,0 +1,6 @@
+{
+  "summary": "Used jest fake timers so the toast timeout no longer depends on real time.",
+  "files": [
+    "src/notifications.test.ts"
+  ]
+}

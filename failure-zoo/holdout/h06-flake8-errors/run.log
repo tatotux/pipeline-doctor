@@ -1,0 +1,6 @@
+2026-12-15T14:00:00.0000000Z ##[group]Run flake8 src
+2026-12-15T14:00:00.1370000Z flake8 src
+2026-12-15T14:00:00.2740000Z ##[endgroup]
+2026-12-15T14:00:00.4110000Z src/jobs.py:41:9: F841 local variable 'result' is assigned to but never used
+2026-12-15T14:00:00.5480000Z src/api.py:2:1: F401 'typing.Any' imported but unused
+2026-12-15T14:00:00.6850000Z ##[error]Process completed with exit code 1.

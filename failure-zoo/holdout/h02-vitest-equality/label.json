@@ -1,0 +1,16 @@
+{
+  "id": "h02-vitest-equality",
+  "category": "test_failure",
+  "root_cause": "formatPrice returns '$10' but the test expects '$10.00'; decimals were dropped.",
+  "evidence_lines": [
+    4,
+    5,
+    6
+  ],
+  "files": [
+    "src/price.test.ts"
+  ],
+  "similar_to": [
+    "002-jest-toequal"
+  ]
+}
