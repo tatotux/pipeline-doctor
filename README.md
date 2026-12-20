@@ -104,3 +104,7 @@ scripts/          dataset generator
 docs/adr/         design decisions
 tests/            unit tests
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
