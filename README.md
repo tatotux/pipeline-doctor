@@ -1,5 +1,7 @@
 # Pipeline Doctor
 
+[![ci](https://github.com/tatotux/pipeline-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/tatotux/pipeline-doctor/actions/workflows/ci.yml)
+
 Pipeline Doctor reads a failed CI log and tells you the likely cause, the lines that prove it, the files involved and a suggested fix, as structured JSON.
 
 ```text
